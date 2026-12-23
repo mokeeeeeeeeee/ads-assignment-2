@@ -11,11 +11,11 @@
 ## Part 1: Observed Values (from `python benchmark.py`) — 1 Point
 
 <!-- Do NOT rename the keys on the left of '='; replace TODO with exact values -->
-- `bad_fibonacci_calls` = TODO
-- `good_fibonacci_calls` = TODO
-- `linear_sum_max_depth` = TODO
-- `binary_sum_max_depth` = TODO
-- `reverse_recursive_result` = TODO
+- `bad_fibonacci_calls` = 21891
+- `good_fibonacci_calls` = 20
+- `linear_sum_max_depth` = 513
+- `binary_sum_max_depth` = 10
+- `reverse_recursive_result` = 1401
 
 ---
 
