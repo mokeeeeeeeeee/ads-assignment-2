@@ -20,9 +20,12 @@ def fast_power_mod(base: int, exp: int, mod: int) -> int:
     Target Time Complexity: O(log exp)
     """
     # TODO (Commit 3): Implement recursive repeated squaring in O(log exp) time
-    pass
-
-
+    if exp <= 0: return 1 % mod
+    elif exp%2==0:
+        half = fast_power_mod(base,exp//2,mod)
+        return ( half * half ) % mod
+    else : return (base * fast_power_mod(base,exp-1,mod)) % mod
+    
 def total_file_size(node: dict[str, Any], ext: str | None = None) -> int:
     """Compute total disk usage (in KB) of a nested folder/file tree using MULTIPLE recursion.
 
