@@ -15,7 +15,7 @@
 - `good_fibonacci_calls` = 20
 - `linear_sum_max_depth` = 513
 - `binary_sum_max_depth` = 10
-- `reverse_recursive_result` = 1401
+- `reverse_recursive_result` = RecursionError
 
 ---
 
