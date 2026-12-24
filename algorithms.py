@@ -60,8 +60,6 @@ def total_file_size(node: dict[str, Any], ext: str | None = None) -> int:
         total += total_file_size(child,ext)
     return total
 
-
-
 def find_first_at_least(sorted_data: list[int], target: int) -> int:
     """Return the smallest index i in [0, len(sorted_data)] such that
     sorted_data[i] >= target (or len(sorted_data) if every element is < target).
@@ -93,4 +91,11 @@ def find_first_at_least(sorted_data: list[int], target: int) -> int:
     Target Time Complexity: O(log n) | Target Space Complexity: O(1)
     """
     # TODO (Commit 5): Implement iteratively (eliminating tail recursion) in O(log n) time, O(1) space
-    pass
+    low, high = 0, len(sorted_data)
+    while low < high:
+        mid = (high + low) // 2
+        if sorted_data[mid] < target:
+            low = mid+1
+        else :
+            high = mid
+    return low
